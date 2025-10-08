@@ -4,7 +4,7 @@ import Button from '../components/Button';
 import { Award, Target, Coffee, Zap } from 'lucide-react';
 
 // You can easily change the main "About Me" image by replacing the URL in the line below.
-const ABOUT_IMAGE_URL = 'a.png';
+const ABOUT_IMAGE_URL = '/a.png';
 
 const AboutPage: React.FC = () => {
   return (

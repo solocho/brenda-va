@@ -7,7 +7,7 @@ import { SERVICES_OVERVIEW, TECH_STACK } from '../constants';
 import { CheckCircle } from 'lucide-react';
 
 // You can easily change the hero image by replacing the URL in the line below.
-const HERO_IMAGE_URL = 'hero.jpg';
+const HERO_IMAGE_URL = '/hero.jpg';
 
 const HomePage: React.FC = () => {
   return (
